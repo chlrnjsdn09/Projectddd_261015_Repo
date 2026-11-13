@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ccfab9270e58c11439c22ff6b39eb0f9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Gameplay/_Data/Villains/Skeletons/Jabban/UnitData_Skeleton_Info_Jabban.asset
+  uploadId: 994100

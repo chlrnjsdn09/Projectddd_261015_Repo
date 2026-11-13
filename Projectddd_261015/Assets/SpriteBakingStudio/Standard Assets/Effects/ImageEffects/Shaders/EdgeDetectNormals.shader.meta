@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0d1644bdf064147baa97f235fc5b4903
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Standard Assets/Effects/ImageEffects/Shaders/EdgeDetectNormals.shader
+  uploadId: 985384

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 9eedfcbc1ac38bd4da966426c6a05559
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Demo/Script/MaterialSwapCustomizer.cs
+  uploadId: 985384

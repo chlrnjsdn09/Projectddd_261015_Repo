@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: dd1a22678e718be49a21884a84661338
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Gameplay/Scripts/Unit/UnitsDamageDisplayListener.cs
+  uploadId: 994100

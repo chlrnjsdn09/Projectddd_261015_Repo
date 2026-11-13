@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f7abed3a0ce56c249b0743e25e988ca0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Animations/Characters/AnimClips/Wolfman/Anim_Character_Wolfman_Attack.anim
+  uploadId: 994100

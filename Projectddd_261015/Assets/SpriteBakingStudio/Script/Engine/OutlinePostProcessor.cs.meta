@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: c6fd36684da643df98d583066463e58b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Script/Engine/OutlinePostProcessor.cs
+  uploadId: 985384

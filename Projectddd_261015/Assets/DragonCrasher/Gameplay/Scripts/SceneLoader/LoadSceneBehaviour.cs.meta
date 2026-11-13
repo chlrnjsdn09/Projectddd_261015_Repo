@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: af1aeca8ab65ef94c9bd93b148e8eb94
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Gameplay/Scripts/SceneLoader/LoadSceneBehaviour.cs
+  uploadId: 994100

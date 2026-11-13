@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 630407a46f4bcb347ae715c917cc4f3e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Gameplay/_Prefabs/Managers/Manager_ScreenFader.prefab
+  uploadId: 994100

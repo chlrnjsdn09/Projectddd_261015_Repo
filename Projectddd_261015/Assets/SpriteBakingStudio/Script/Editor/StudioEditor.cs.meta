@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 01625c7c2d141314cb2d39468b6fd135
+timeCreated: 1529548184
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Script/Editor/StudioEditor.cs
+  uploadId: 985384

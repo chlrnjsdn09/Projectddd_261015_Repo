@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 45f7b2e3c78185248b3adbb14429c2ab
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2655988077585873504
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Presets/UtilityTexture.preset
+  uploadId: 994100

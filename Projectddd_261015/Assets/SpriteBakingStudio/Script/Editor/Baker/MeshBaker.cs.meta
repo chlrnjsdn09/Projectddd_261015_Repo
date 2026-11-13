@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 37ab9d2b66a820545a9674748ef67c85
+timeCreated: 1613804286
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Script/Editor/Baker/MeshBaker.cs
+  uploadId: 985384

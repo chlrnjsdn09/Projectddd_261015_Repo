@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1799129f58762a744ac37a429ed0f5e3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Gameplay/_Data/Heroes/Wolfman/UnitData_Wolfman_Info_Oriz.asset
+  uploadId: 994100

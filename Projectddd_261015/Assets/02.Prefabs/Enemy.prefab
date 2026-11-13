@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Prefab>
+  <m_ObjectHideFlags>0</m_ObjectHideFlags>
+  <m_CorrespondingSourceObject>m_LocalGameObject</m_CorrespondingSourceObject>
+  <m_PrefabInternal>
+    <m_CorrespondingSourceObjectFileID>0</m_CorrespondingSourceFileID>
+    <m_GameObject>{m_ObjectHideFlags: 0, m_Name: "Enemy", m_LocalPosition: {x: 0, y: 0, z: 0}, m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}, m_LocalScale: {x: 1, y: 1, z: 1}, m_Tags: {}, m_Components:[
+      {class: "EnemyShooter", script: {fileID: 0}, m_Player: {fileID: 0}, m_BulletPrefab: {fileID: 0}, m_FireInterval: 1.0, m_BulletSpeed: 5.0, m_SpawnDistance: 0.6, m_HomingEnabled: true, m_HomingTurnSpeed: 150.0, m_HomingDelay: 0.0}
+    ]}</m_GameObject>
+    <m_LocalHideFlags>0</m_LocalHideFlags>
+    <m_EditorHideFlags>0</m_EditorHideFlags>
+    <m_Script> {fileID: 0} </m_Script>
+  </m_PrefabInternal>
+</Prefab>

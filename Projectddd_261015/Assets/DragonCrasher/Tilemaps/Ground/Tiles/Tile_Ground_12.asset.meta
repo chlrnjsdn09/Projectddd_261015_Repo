@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4fc036829d34e4e12990b3882e05121f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Tilemaps/Ground/Tiles/Tile_Ground_12.asset
+  uploadId: 994100

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4bec857bcf6cfa3449ae16abdfeb57aa
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Timeline/Units/Witch/Timeline_Witch_Attack_Special.playable
+  uploadId: 994100

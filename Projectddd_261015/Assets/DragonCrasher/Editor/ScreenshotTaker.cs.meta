@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 7ad87fd7779eadd4a98aa7859dddc1e5
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Editor/ScreenshotTaker.cs
+  uploadId: 994100

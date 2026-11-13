@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6cc7a24444ee4d048a463ced3686fd0c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Gameplay/_Data/Villains/Dragon/UnitData_Dragon_SFX.asset
+  uploadId: 994100

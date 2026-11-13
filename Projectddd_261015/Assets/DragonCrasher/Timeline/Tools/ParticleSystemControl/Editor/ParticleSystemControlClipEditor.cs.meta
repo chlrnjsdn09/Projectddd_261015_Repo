@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: 09a188d3b52c3664db0ccd959493dd1e
+timeCreated: 1512370570
+licenseType: Store
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Timeline/Tools/ParticleSystemControl/Editor/ParticleSystemControlClipEditor.cs
+  uploadId: 994100

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6a6d62dcfccd33b4c9de4df187348246
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Timeline/Tools/ParticleSystemControl/Editor/jp.keijiro.klak.timeline.particlesystemcontrol.Editor.asmdef
+  uploadId: 994100

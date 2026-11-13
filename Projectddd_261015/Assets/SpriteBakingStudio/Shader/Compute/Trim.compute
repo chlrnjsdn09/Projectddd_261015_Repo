@@ -1,0 +1,27 @@
+﻿#pragma kernel TrimFunction
+
+StructuredBuffer<uint> srcBuffer;
+uint srcFirstX;
+uint srcFirstY;
+uint srcWidth;
+uint copyWidth;
+uint copyHeight;
+uint destFirstX;
+uint destFirstY;
+uint destWidth;
+
+RWStructuredBuffer<uint> destBuffer;
+
+[numthreads(1024, 1, 1)]
+void TrimFunction (uint3 id : SV_DispatchThreadID)
+{
+    uint copyCount = copyWidth * copyHeight;
+    if (id.x >= copyCount)
+        return;
+
+    uint x = id.x % copyWidth;
+    uint y = id.x / copyWidth;
+    uint srcIndex = (srcFirstY + y) * srcWidth + (srcFirstX + x);
+    uint destIndex = (destFirstY + y) * destWidth + (destFirstX + x);
+    destBuffer[destIndex] = srcBuffer[srcIndex];
+}

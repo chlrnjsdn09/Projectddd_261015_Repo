@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 860a27247907abf4992ee63d5527ebf9
+timeCreated: 1434677468
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Shadow/MatteShadow.mat
+  uploadId: 985384

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 354fc03e904b9374b8998ccfe0174855
+timeCreated: 1551498800
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Prefab/Extractor/Opaque.prefab
+  uploadId: 985384

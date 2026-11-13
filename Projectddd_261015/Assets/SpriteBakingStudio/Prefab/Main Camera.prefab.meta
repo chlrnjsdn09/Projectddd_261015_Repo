@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2e3d62354f9cd0a4da98a490019e7ac2
+timeCreated: 1610492248
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Prefab/Main Camera.prefab
+  uploadId: 985384

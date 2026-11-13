@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: b53934eb6f96df54e80ac5eeb5116c29
+timeCreated: 1607431261
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Script/Editor/Helper/TextureHelper.cs
+  uploadId: 985384

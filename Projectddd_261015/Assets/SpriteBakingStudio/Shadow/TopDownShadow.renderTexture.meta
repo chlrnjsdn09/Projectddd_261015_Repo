@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 38e9347a6ea41ff48b565090198929ee
+timeCreated: 1518240686
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Shadow/TopDownShadow.renderTexture
+  uploadId: 985384

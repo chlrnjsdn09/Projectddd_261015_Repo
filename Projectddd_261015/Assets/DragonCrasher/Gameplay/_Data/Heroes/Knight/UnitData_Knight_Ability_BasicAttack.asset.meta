@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: cc17dddbdf351f14d9d2f7ba21bde916
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Gameplay/_Data/Heroes/Knight/UnitData_Knight_Ability_BasicAttack.asset
+  uploadId: 994100

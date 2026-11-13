@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 9ce107479d11178d11005b9844295342
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Standard Assets/Effects/ToonShading/Shaders/ToonBasicOutline.shader
+  uploadId: 985384

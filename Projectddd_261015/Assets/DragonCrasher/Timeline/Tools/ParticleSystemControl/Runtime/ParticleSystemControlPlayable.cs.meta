@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: 9d3d8773c1369c948800e872b0b771c3
+timeCreated: 1512370570
+licenseType: Store
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Timeline/Tools/ParticleSystemControl/Runtime/ParticleSystemControlPlayable.cs
+  uploadId: 994100

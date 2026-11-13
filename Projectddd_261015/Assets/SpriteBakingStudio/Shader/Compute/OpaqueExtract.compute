@@ -1,0 +1,77 @@
+﻿#pragma kernel OpaqueExtractFunction
+
+StructuredBuffer<uint> blackBuffer;
+StructuredBuffer<uint> whiteBuffer;
+
+uint width;
+uint textureSize;
+
+RWStructuredBuffer<uint> resultBuffer;
+
+// [minX, minY, maxX, maxY, hasValidPixels]. Seeded from the CPU so the min slots
+// start at UINT_MAX and the max slots at 0; hasValidPixels stays 0 when no pixel
+// meets the contract, which is the only reliable "empty" signal (the min/max
+// slots keep their seed values in that case).
+RWStructuredBuffer<uint> boundBuffer;
+
+// Reduced per group first so the global atomics below run once per group instead
+// of once per valid pixel.
+groupshared uint groupMinX;
+groupshared uint groupMinY;
+groupshared uint groupMaxX;
+groupshared uint groupMaxY;
+groupshared uint groupHasValidPixels;
+
+[numthreads(1024, 1, 1)]
+void OpaqueExtractFunction (uint3 id : SV_DispatchThreadID, uint groupIndex : SV_GroupIndex)
+{
+    if (groupIndex == 0)
+    {
+        groupMinX = 0xFFFFFFFF;
+        groupMinY = 0xFFFFFFFF;
+        groupMaxX = 0;
+        groupMaxY = 0;
+        groupHasValidPixels = 0;
+    }
+
+    // Every thread of the group must reach each barrier, so out-of-range threads
+    // fall through the body instead of returning early.
+    GroupMemoryBarrierWithGroupSync();
+
+    if (id.x < textureSize)
+    {
+        uint pixelOnBlack = blackBuffer[id.x];
+        uint pixelOnWhite = whiteBuffer[id.x];
+
+        // Opacity contract: a pixel counts as opaque only when the black- and
+        // white-background renders agree on every channel. Agreement means the
+        // background never bled in, so the two source pixels are identical and
+        // it does not matter which one is written. A looser per-channel test
+        // would admit pixels that provably did take background, and any value
+        // written for those is already contaminated.
+        if (pixelOnBlack == pixelOnWhite)
+        {
+            resultBuffer[id.x] = pixelOnWhite;
+
+            uint x = id.x % width;
+            uint y = id.x / width;
+
+            InterlockedMin(groupMinX, x);
+            InterlockedMin(groupMinY, y);
+            InterlockedMax(groupMaxX, x);
+            InterlockedMax(groupMaxY, y);
+            InterlockedOr(groupHasValidPixels, 1);
+        }
+    }
+
+    GroupMemoryBarrierWithGroupSync();
+
+    if (groupIndex == 0 && groupHasValidPixels != 0)
+    {
+        InterlockedMin(boundBuffer[0], groupMinX);
+        InterlockedMin(boundBuffer[1], groupMinY);
+        InterlockedMax(boundBuffer[2], groupMaxX);
+        InterlockedMax(boundBuffer[3], groupMaxY);
+        InterlockedOr(boundBuffer[4], 1);
+    }
+}

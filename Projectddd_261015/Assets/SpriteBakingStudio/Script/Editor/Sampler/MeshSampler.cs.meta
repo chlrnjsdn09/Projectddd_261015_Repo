@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: f40db0c388cb9b34fa1966de20d24654
+timeCreated: 1613804286
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Script/Editor/Sampler/MeshSampler.cs
+  uploadId: 985384

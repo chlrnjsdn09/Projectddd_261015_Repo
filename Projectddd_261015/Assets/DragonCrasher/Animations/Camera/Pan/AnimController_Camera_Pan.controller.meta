@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 462c50c9b09ac4b918a34995e219a701
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Animations/Camera/Pan/AnimController_Camera_Pan.controller
+  uploadId: 994100

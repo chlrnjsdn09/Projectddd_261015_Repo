@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 74768ab6d9df09c43baccdda2aeafe24
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Gameplay/_Data/Villains/Skeletons/Yuanxing/UnitData_Skeleton_Ability_BasicAttack_C.asset
+  uploadId: 994100

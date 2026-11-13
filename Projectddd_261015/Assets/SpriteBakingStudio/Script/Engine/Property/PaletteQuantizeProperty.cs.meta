@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 5ca10a8327b14b0ab4472bd47b8c8414
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Script/Engine/Property/PaletteQuantizeProperty.cs
+  uploadId: 985384

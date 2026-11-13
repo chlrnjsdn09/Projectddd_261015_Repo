@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 64af3ceaf545d3341b852718827f2b64
+timeCreated: 1491318587
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Timeline/Tools/DefaultPlayables/TimeDilation/TimeDilationMixerBehaviour.cs
+  uploadId: 994100

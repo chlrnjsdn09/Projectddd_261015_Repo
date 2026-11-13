@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: fff2093aa3d481e44b45811231977b54
+timeCreated: 1610765607
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Script/Engine/PrefabBuilder.cs
+  uploadId: 985384

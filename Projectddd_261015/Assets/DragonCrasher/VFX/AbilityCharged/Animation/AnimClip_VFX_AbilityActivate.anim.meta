@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2edcfdfdb01c76b4c9d26744140cd935
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/VFX/AbilityCharged/Animation/AnimClip_VFX_AbilityActivate.anim
+  uploadId: 994100

@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 828dca2b0b7ca4545bf0c8d378e8e609
+timeCreated: 1609055530
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Script/Engine/Extractor/Extractor.cs
+  uploadId: 985384

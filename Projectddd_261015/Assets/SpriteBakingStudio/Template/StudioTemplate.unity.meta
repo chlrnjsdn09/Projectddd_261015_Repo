@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 41e9ca075f5ea4a408aa85ebaedfa4dd
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Template/StudioTemplate.unity
+  uploadId: 985384

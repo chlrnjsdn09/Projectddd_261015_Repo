@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8fc833ce9d9c19f45a68e704ea458de2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/VFX/UnitAbilities/Dragon/_Prefabs/P_Dragon_VFX_FireBreath.prefab
+  uploadId: 994100

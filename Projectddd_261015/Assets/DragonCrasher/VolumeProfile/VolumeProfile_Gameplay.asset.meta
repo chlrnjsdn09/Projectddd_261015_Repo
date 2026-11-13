@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e62eee092a0b940da832ac445d3df1c5
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/VolumeProfile/VolumeProfile_Gameplay.asset
+  uploadId: 994100

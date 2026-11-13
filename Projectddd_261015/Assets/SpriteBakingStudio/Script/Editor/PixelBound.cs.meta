@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: b997661f9ea5d5b4e80ad63ff45466cd
+timeCreated: 1610793354
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Script/Editor/PixelBound.cs
+  uploadId: 985384

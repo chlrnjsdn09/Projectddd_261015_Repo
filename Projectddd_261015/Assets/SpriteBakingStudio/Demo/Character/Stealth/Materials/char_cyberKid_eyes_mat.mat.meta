@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 360819a2d7fedd64481e09a33359fd80
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Demo/Character/Stealth/Materials/char_cyberKid_eyes_mat.mat
+  uploadId: 985384

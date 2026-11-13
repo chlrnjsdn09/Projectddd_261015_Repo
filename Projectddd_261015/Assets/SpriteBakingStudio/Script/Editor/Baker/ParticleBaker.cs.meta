@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 94ccc6400da0c464b9a99ac6490c6a7e
+timeCreated: 1605092071
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Script/Editor/Baker/ParticleBaker.cs
+  uploadId: 985384

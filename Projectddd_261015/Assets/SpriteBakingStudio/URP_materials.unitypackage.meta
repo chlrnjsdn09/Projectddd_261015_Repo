@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c691eb4830cfefd45a9666738fb767b1
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/URP_materials.unitypackage
+  uploadId: 985384

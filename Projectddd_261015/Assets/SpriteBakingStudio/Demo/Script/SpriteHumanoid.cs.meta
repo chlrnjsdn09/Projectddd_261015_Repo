@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: caf7b94310cde774d94c9d057df0d7ca
+timeCreated: 1618407980
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Demo/Script/SpriteHumanoid.cs
+  uploadId: 985384

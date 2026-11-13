@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: f1c8b606925f56c42b9d32f51efdcdec
+timeCreated: 1605443601
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Script/Engine/Property/SimpleShadowProperty.cs
+  uploadId: 985384

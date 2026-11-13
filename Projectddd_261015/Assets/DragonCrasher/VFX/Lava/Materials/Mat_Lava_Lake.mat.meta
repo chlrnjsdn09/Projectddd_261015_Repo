@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0ea48ee5fa1b8964f82362b07b67f000
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/VFX/Lava/Materials/Mat_Lava_Lake.mat
+  uploadId: 994100

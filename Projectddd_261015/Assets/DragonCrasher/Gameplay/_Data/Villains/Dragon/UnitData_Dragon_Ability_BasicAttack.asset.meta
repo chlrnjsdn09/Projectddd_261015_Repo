@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: fc191cb3e149e3e469828a6598a7530d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Gameplay/_Data/Villains/Dragon/UnitData_Dragon_Ability_BasicAttack.asset
+  uploadId: 994100

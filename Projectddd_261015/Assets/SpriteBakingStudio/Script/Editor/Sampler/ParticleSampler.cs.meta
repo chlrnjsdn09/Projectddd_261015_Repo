@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: e1ac5a0ad55e8d945b2fbc114f5eceed
+timeCreated: 1605100790
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Script/Editor/Sampler/ParticleSampler.cs
+  uploadId: 985384

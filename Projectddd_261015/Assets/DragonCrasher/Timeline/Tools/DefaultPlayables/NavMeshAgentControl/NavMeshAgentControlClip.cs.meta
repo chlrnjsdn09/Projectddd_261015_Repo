@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: cfedc374dca69334db907af09ba5c404
+timeCreated: 1492603101
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Timeline/Tools/DefaultPlayables/NavMeshAgentControl/NavMeshAgentControlClip.cs
+  uploadId: 994100

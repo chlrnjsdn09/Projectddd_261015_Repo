@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 43435b865291bbd45917331a7d3c7397
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Demo/Character/Stealth/Animations/HumanoidController.controller
+  uploadId: 985384

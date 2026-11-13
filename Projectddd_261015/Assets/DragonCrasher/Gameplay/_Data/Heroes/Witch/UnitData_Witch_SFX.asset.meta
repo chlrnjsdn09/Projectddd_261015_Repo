@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2789e6c5ce4396c45bba69b90127a042
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Gameplay/_Data/Heroes/Witch/UnitData_Witch_SFX.asset
+  uploadId: 994100

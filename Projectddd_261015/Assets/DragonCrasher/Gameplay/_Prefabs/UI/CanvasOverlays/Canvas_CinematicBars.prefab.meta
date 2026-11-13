@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: bed1157cae8afca41a904f021c5993a6
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Gameplay/_Prefabs/UI/CanvasOverlays/Canvas_CinematicBars.prefab
+  uploadId: 994100

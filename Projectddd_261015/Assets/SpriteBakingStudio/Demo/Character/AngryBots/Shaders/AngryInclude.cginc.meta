@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: ff12f498a93ac8343a93557fd941a2ae
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Demo/Character/AngryBots/Shaders/AngryInclude.cginc
+  uploadId: 985384

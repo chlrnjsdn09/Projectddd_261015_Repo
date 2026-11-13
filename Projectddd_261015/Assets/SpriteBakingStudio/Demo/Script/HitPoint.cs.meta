@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 50c034cc1a2e002499cf7479b1e59d63
+timeCreated: 1618407926
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Demo/Script/HitPoint.cs
+  uploadId: 985384

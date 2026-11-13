@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: df28c0bfcc5d6e54a8dd0af16009a50e
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Demo/Character/Stealth/Materials/char_cyberKid_suit_mat.mat
+  uploadId: 985384

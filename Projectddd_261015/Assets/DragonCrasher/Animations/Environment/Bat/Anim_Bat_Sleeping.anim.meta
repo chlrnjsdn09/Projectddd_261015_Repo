@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d839ecd7b00613a4f9466a19bbbf8e35
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Animations/Environment/Bat/Anim_Bat_Sleeping.anim
+  uploadId: 994100

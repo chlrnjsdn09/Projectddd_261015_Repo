@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a633a726c7e5de646b8a4ef73f4285ec
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/VFX/CameraSortingLayerTexture/Posterize/Mat_CameraSortingLayerTexture_Posterize.mat
+  uploadId: 994100

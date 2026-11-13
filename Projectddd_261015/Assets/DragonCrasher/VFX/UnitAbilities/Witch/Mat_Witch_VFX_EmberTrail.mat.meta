@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 97324d30bf15f5145bc332f72c95243d
+timeCreated: 1471532950
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/VFX/UnitAbilities/Witch/Mat_Witch_VFX_EmberTrail.mat
+  uploadId: 994100

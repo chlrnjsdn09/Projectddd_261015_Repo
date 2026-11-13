@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7b86721edbfd4c24b81deffae7b1cec6
+timeCreated: 1551498800
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Prefab/Extractor/Particle.prefab
+  uploadId: 985384

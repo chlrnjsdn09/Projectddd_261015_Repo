@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 60a46df71382f16468a166ff6b0efafc
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Art/Environment/_Prefabs/EnvironmentPieces/Lava/P_Lava_Light_Glow.prefab
+  uploadId: 994100

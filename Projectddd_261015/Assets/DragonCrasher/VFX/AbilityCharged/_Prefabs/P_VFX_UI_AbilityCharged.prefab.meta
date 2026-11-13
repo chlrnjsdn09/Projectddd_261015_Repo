@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a0a431329f69e7a4887b5fd1f7b20473
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/VFX/AbilityCharged/_Prefabs/P_VFX_UI_AbilityCharged.prefab
+  uploadId: 994100

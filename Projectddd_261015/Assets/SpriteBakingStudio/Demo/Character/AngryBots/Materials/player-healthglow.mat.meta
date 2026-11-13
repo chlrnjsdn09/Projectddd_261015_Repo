@@ -1,0 +1,11 @@
+fileFormatVersion: 2
+guid: 819226f6e5961434087c87bab9a2e025
+NativeFormatImporter:
+  userData: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Demo/Character/AngryBots/Materials/player-healthglow.mat
+  uploadId: 985384

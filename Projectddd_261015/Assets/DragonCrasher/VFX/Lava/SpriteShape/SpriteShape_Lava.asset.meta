@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4c9af463202856d48bdb8f9053c10b18
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/VFX/Lava/SpriteShape/SpriteShape_Lava.asset
+  uploadId: 994100

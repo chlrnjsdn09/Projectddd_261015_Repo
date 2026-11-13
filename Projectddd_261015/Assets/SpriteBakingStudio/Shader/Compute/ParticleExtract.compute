@@ -1,0 +1,54 @@
+#pragma kernel PremultipliedAlphaExtractFunction
+#pragma kernel AdditiveExtractFunction
+
+StructuredBuffer<float4> capturedBuffer;
+
+uint width;
+uint textureSize;
+float alphaThreshold;
+
+RWStructuredBuffer<float4> resultBuffer;
+
+[numthreads(1024, 1, 1)]
+void PremultipliedAlphaExtractFunction(uint3 id : SV_DispatchThreadID)
+{
+    if (id.x >= textureSize)
+        return;
+
+    uint x = id.x % width;
+    uint y = id.x / width;
+    uint index = y * width + x;
+
+    float4 pixel = capturedBuffer[index];
+    if (pixel.a <= alphaThreshold)
+    {
+        resultBuffer[index] = float4(0, 0, 0, 0);
+        return;
+    }
+
+    resultBuffer[index] = pixel;
+}
+
+[numthreads(1024, 1, 1)]
+void AdditiveExtractFunction(uint3 id : SV_DispatchThreadID)
+{
+    if (id.x >= textureSize)
+        return;
+
+    uint x = id.x % width;
+    uint y = id.x / width;
+    uint index = y * width + x;
+
+    float4 pixel = capturedBuffer[index];
+    float intensity = max(pixel.r, max(pixel.g, pixel.b));
+    float visibility = max(pixel.a, intensity);
+
+    if (visibility <= alphaThreshold)
+    {
+        resultBuffer[index] = float4(0, 0, 0, 0);
+        return;
+    }
+
+    pixel.a = saturate(visibility);
+    resultBuffer[index] = pixel;
+}

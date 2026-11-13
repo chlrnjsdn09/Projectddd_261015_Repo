@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4364ea7155ac1474488454d5886c2ab6
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Gameplay/_Prefabs/UI/CanvasOverlays/Debug/Canvas_Debug.prefab
+  uploadId: 994100

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c8cc1e1b33bdce7449b629f4ed6a831c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/VFX/UnitAbilities/Witch/Mat_Witch_VFX_EnergyBall.mat
+  uploadId: 994100

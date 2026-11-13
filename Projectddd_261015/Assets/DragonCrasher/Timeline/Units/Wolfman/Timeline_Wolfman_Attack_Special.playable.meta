@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3ba68600d37c2d14e8e445ec9e010370
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Timeline/Units/Wolfman/Timeline_Wolfman_Attack_Special.playable
+  uploadId: 994100

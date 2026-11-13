@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 59425a4fd85a15c48aa129a4817fe816
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Gameplay/_Data/Heroes/Knight/UnitData_Knight_SFX.asset
+  uploadId: 994100

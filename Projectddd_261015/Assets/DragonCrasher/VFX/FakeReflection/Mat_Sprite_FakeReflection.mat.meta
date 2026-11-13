@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1a18d3013b4b2485497b5b0e48a918ff
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/VFX/FakeReflection/Mat_Sprite_FakeReflection.mat
+  uploadId: 994100

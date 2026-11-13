@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 3d0010e2466e5bd4c86d03c2856dcc36
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Tile/Square.mat
+  uploadId: 985384

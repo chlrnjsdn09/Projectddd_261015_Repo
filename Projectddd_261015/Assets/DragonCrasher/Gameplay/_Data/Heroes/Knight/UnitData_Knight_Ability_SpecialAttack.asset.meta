@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4be88d42a6de6af48b30a1b9ab19be32
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Gameplay/_Data/Heroes/Knight/UnitData_Knight_Ability_SpecialAttack.asset
+  uploadId: 994100

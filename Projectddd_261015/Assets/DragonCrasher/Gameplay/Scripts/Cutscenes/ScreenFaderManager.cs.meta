@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: ba3c24dbba848014d8df3dae18427198
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Gameplay/Scripts/Cutscenes/ScreenFaderManager.cs
+  uploadId: 994100

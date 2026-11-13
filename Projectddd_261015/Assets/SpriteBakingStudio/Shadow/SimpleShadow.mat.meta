@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 85834b3101e60494e8f1889a3f72e26b
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Shadow/SimpleShadow.mat
+  uploadId: 985384

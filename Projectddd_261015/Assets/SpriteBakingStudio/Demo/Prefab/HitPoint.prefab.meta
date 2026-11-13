@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9757d89c279ddcb44a3e184ecdd81672
+timeCreated: 1608965707
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Demo/Prefab/HitPoint.prefab
+  uploadId: 985384

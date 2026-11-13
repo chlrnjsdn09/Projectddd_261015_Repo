@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2d7a12666e6d485482cad87b38f524f4
+ComputeShaderImporter:
+  externalObjects: {}
+  currentAPIMask: 4
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Shader/Compute/ParticleExtract.compute
+  uploadId: 985384

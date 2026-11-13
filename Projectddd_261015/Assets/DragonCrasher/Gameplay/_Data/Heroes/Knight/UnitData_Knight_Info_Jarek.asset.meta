@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4d2327bf4f5626549bcdad1296a34acd
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Gameplay/_Data/Heroes/Knight/UnitData_Knight_Info_Jarek.asset
+  uploadId: 994100

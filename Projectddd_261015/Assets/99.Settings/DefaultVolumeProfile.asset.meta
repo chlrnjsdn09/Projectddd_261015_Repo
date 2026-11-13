@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3f9215ea0144899419cfbc0957140d3f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/99.Settings/DefaultVolumeProfile.asset
+  uploadId: 994100

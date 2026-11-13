@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 88173aff48b4ccb429d83dca32d03a86
+timeCreated: 1496916563
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 190721
+  packageName: Dragon Crashers | 2D Sample Project
+  packageVersion: 1.7.0
+  assetPath: Assets/Timeline/Tools/DefaultPlayables/ScreenFader/ScreenFaderMixerBehaviour.cs
+  uploadId: 994100

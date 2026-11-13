@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8db86ee54cf7b0f42bcb51eb802303d7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 31247
+  packageName: Sprite Baking Studio (3D to 2D)
+  packageVersion: 5.1.0
+  assetPath: Assets/SpriteBakingStudio/Demo/Material/BumpedMaterial.mat
+  uploadId: 985384
