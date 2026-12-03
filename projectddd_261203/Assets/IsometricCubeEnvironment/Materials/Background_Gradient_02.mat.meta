@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1c54b94d8b9ec204baaa0a12187a5c71
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 144324
+  packageName: Isometric Cube Environment
+  packageVersion: 1.2
+  assetPath: Assets/IsometricCubeEnvironment/Materials/Background_Gradient_02.mat
+  uploadId: 324093

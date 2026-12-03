@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: be0c2c713470e99498b69474c526978f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 144324
+  packageName: Isometric Cube Environment
+  packageVersion: 1.2
+  assetPath: Assets/IsometricCubeEnvironment/Prefabs/Tube_03.prefab
+  uploadId: 324093

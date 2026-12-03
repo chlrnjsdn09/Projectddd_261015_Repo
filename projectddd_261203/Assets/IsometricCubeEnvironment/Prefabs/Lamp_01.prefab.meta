@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 97dff3eee71916746b4d05bb0599b12f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 144324
+  packageName: Isometric Cube Environment
+  packageVersion: 1.2
+  assetPath: Assets/IsometricCubeEnvironment/Prefabs/Lamp_01.prefab
+  uploadId: 324093

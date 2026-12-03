@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: fa178b42f7115124f80a41f5b84749a3
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 144324
+  packageName: Isometric Cube Environment
+  packageVersion: 1.2
+  assetPath: Assets/IsometricCubeEnvironment/Documentation/Isometric Cube Environment
+    - Documentation - v2.pdf
+  uploadId: 324093

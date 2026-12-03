@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 06555d484ab46214f949b0ee4be36f30
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 144324
+  packageName: Isometric Cube Environment
+  packageVersion: 1.2
+  assetPath: Assets/IsometricCubeEnvironment/Prefabs/Controller_05_Rigged.prefab
+  uploadId: 324093

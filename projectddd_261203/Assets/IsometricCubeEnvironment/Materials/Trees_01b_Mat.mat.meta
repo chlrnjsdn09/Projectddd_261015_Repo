@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: db30f4914ef90b14baa263f63183c15e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 144324
+  packageName: Isometric Cube Environment
+  packageVersion: 1.2
+  assetPath: Assets/IsometricCubeEnvironment/Materials/Trees_01b_Mat.mat
+  uploadId: 324093

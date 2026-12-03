@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: aa447f48347e2e749a46ab30b69b269b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 144324
+  packageName: Isometric Cube Environment
+  packageVersion: 1.2
+  assetPath: Assets/IsometricCubeEnvironment/Demos/Level_04_Profiles/Main Camera
+    Profile.asset
+  uploadId: 324093

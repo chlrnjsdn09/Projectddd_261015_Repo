@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1d0631bc71d2ada48b3cc22235e3cae9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 144324
+  packageName: Isometric Cube Environment
+  packageVersion: 1.2
+  assetPath: Assets/IsometricCubeEnvironment/LightweightRenderPipelineAsset.asset
+  uploadId: 324093

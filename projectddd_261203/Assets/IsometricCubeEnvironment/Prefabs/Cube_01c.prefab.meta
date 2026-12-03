@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a76432d451c07014194e7b16b92b62ec
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 144324
+  packageName: Isometric Cube Environment
+  packageVersion: 1.2
+  assetPath: Assets/IsometricCubeEnvironment/Prefabs/Cube_01c.prefab
+  uploadId: 324093

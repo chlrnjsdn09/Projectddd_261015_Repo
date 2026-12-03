@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d8056bd335949b94287a34a0ba677de2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 144324
+  packageName: Isometric Cube Environment
+  packageVersion: 1.2
+  assetPath: Assets/IsometricCubeEnvironment/Particles/Electricity_Particle.prefab
+  uploadId: 324093

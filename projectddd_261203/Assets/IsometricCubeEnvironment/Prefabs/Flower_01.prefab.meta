@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d3fae0bd23adfb3469f0c58e707bd0a8
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 144324
+  packageName: Isometric Cube Environment
+  packageVersion: 1.2
+  assetPath: Assets/IsometricCubeEnvironment/Prefabs/Flower_01.prefab
+  uploadId: 324093

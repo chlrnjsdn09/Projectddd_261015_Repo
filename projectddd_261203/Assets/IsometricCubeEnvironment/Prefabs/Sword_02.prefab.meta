@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ec288e1bef5c1a9459cf9def5e8ca481
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 144324
+  packageName: Isometric Cube Environment
+  packageVersion: 1.2
+  assetPath: Assets/IsometricCubeEnvironment/Prefabs/Sword_02.prefab
+  uploadId: 324093

@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 7e316ae6ec712c4458cae4b1ecf0a9cb
+ScriptedImporter:
+  fileIDToRecycleName:
+    4800000: MainAsset
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 625f186215c104763be7675aa2d941aa, type: 3}
+AssetOrigin:
+  serializedVersion: 1
+  productId: 144324
+  packageName: Isometric Cube Environment
+  packageVersion: 1.2
+  assetPath: Assets/IsometricCubeEnvironment/Shaders/StandardSpecularNormalUVOffset.shadergraph
+  uploadId: 324093

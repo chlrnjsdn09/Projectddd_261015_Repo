@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b8acb322e7508554ead2eece307e7d2e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 144324
+  packageName: Isometric Cube Environment
+  packageVersion: 1.2
+  assetPath: Assets/IsometricCubeEnvironment/Prefabs/Brick_01.prefab
+  uploadId: 324093

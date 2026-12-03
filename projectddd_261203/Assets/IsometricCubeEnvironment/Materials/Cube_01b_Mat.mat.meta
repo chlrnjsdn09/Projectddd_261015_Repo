@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8358b62171ab03947be27be7285a1f40
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 144324
+  packageName: Isometric Cube Environment
+  packageVersion: 1.2
+  assetPath: Assets/IsometricCubeEnvironment/Materials/Cube_01b_Mat.mat
+  uploadId: 324093

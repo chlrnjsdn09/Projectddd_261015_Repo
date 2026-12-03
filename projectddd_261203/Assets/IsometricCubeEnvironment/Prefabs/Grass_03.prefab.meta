@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ea90fd5a9f9dec2428f25010afcec415
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 144324
+  packageName: Isometric Cube Environment
+  packageVersion: 1.2
+  assetPath: Assets/IsometricCubeEnvironment/Prefabs/Grass_03.prefab
+  uploadId: 324093
